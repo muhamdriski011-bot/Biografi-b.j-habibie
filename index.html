@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biografi B.J. Habibie</title>
+  <style>
+    /* Reset dasar dan gaya umum */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f4f9ff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #005bac;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+      animation: fadeInDown 1s ease;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    header img {
+      width: 160px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 4px solid #fff;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: fadeIn 1.5s ease;
+    }
+
+    section {
+      margin-bottom: 50px;
+    }
+
+    .bio h2,
+    .section-title {
+      color: #005bac;
+      margin-bottom: 20px;
+      font-size: 2em;
+      border-bottom: 3px solid #005bac;
+      display: inline-block;
+      padding-bottom: 6px;
+    }
+
+    .bio p {
+      text-align: justify;
+      font-size: 1.1em;
+      margin-top: 15px;
+      line-height: 1.8;
+    }
+
+    .infografis,
+    .prestasi,
+    .nilai {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-left: 6px solid #005bac;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: slideUp 1s forwards;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      color: #005bac;
+      margin-bottom: 12px;
+      font-size: 1.3em;
+    }
+
+    /* Animasi delay */
+    .card:nth-child(2) { animation-delay: 0.2s; }
+    .card:nth-child(3) { animation-delay: 0.4s; }
+    .card:nth-child(4) { animation-delay: 0.6s; }
+    .card:nth-child(5) { animation-delay: 0.8s; }
+    .card:nth-child(6) { animation-delay: 1s; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #005bac;
+      color: #fff;
+      animation: fadeIn 2s ease;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+      header img {
+        width: 130px;
+        height: 170px;
+      }
+      .bio p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>B.J. Habibie</h1>
+    <p>Presiden ke-3 Republik Indonesia & Bapak Teknologi</p>
+    <img src="1.jpg" alt="Foto B.J. Habibie" />
+  </header>
+  
+  <section class="kelompok">
+  <h2 class="section-title">Nama Kelompok</h2>
+  <ul>
+    <li>1. MUHAMAD RISKI</li>
+    <li>2. GHANI</li>
+    <li>3. PAUDRYA PANDU</li>
+    <li>4. M.SIDIQ</li>
+  </ul>
+  <h2 class="section-title">X-PPLG 3</h2>
+</section>
+  
+
+  <div class="container">
+    <section class="bio">
+      <h2>Biografi</h2>
+      <p>
+        Bacharuddin Jusuf Habibie lahir pada 25 Juni 1936 di Parepare, Sulawesi Selatan. Ia adalah seorang insinyur penerbangan dan negarawan Indonesia yang dikenal sebagai tokoh visioner dalam dunia teknologi dan reformasi nasional.
+      </p>
+      <p>
+        Habibie menempuh pendidikan tinggi di Jerman dan sukses meniti karier internasional sebelum kembali ke Indonesia untuk membangun industri strategis nasional, terutama di bidang dirgantara. Ia menjabat sebagai Presiden RI pada masa transisi penting tahun 1998-1999. B.J. Habibie wafat pada 11 September 2019.
+      </p>
+    </section>
+
+    <section class="infografis">
+      <div class="card">
+        <h3>Tanggal Lahir</h3>
+        <p>25 Juni 1936, Parepare, Sulawesi Selatan</p>
+      </div>
+      <div class="card">
+        <h3>Pendidikan</h3>
+        <p>RWTH Aachen, Jerman (Teknik Penerbangan)</p>
+      </div>
+      <div class="card">
+        <h3>Jabatan Presiden</h3>
+        <p>1998 - 1999 (Presiden ke-3 RI)</p>
+      </div>
+      <div class="card">
+        <h3>Karya Teknologi</h3>
+        <p>Merancang pesawat N-250 dan memimpin IPTN (sekarang PTDI)</p>
+      </div>
+    </section>
+
+    <section class="prestasi">
+      <h2 class="section-title">Karier & Prestasi</h2>
+
+      <div class="card">
+        <h3>Menteri Riset & Teknologi</h3>
+        <p>Selama lebih dari 20 tahun, Habibie memimpin pengembangan teknologi strategis nasional.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pengembangan Industri Dirgantara</h3>
+        <p>Berhasil memproduksi pesawat buatan Indonesia, N-250.</p>
+      </div>
+
+      <div class="card">
+        <h3>Penghargaan Tinggi</h3>
+        <p>Memperoleh Bintang Republik Indonesia Adipradana dan banyak penghargaan luar negeri.</p>
+      </div>
+
+      <div class="card">
+        <h3>Reformasi Politik</h3>
+        <p>Mempercepat demokratisasi melalui pemilu bebas dan pembebasan pers.</p>
+      </div>
+    </section>
+
+    <section class="nilai">
+      <h2 class="section-title">Nilai-Nilai Inspiratif dari B.J. Habibie</h2>
+
+      <div class="card">
+        <h3>Cinta Tanah Air</h3>
+        <p>Meninggalkan karier internasional demi membangun bangsa sendiri.</p>
+      </div>
+
+      <div class="card">
+        <h3>Keuletan dalam Belajar</h3>
+        <p>Menjadi ahli aerodinamika setelah belajar keras di luar negeri.</p>
+      </div>
+
+      <div class="card">
+  <h3>Dedikasi pada Teknologi</h3>
+  <p>
+    Habibie mendedikasikan hidupnya untuk kemajuan teknologi Indonesia, khususnya dalam bidang kedirgantaraan. Ia memimpin proyek pembuatan pesawat N-250 dan membangun industri strategis nasional melalui IPTN. Visi besarnya adalah menjadikan Indonesia negara maju berbasis ilmu pengetahuan dan inovasi.
+  </p>
+</div>
+
